@@ -7,6 +7,7 @@ import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/cn";
 import { CoMark } from "@/components/co-mark";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { LocaleSwitch } from "@/components/locale-switch";
 import { WorkerPills } from "@/components/jobs/worker-pills";
 import { UsageMeter } from "@/components/usage-meter";
 import { instrumentSerif } from "@/lib/fonts";
@@ -241,6 +242,7 @@ export function MobileNav({ followupsEnabled }: { followupsEnabled: boolean }) {
         <div className="co-msafe mt-auto space-y-3 border-t border-border px-4 pt-4">
           <UsageMeter />
           <ThemeToggle showLabel className="bg-surface-hover/40" />
+          <LocaleSwitch className="bg-surface-hover/40" />
         </div>
       </aside>
     </>
